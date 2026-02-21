@@ -1,0 +1,36 @@
+.footer {
+    background: var(--surface-elevated);
+    color: var(--muted-text);
+    padding: 16px 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.footer-container span {
+    opacity: 0.8;
+}
+
+.footer-container span:hover {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+}
+
+/* Адаптивность — на мобильных колонки ставим вертикально */
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}

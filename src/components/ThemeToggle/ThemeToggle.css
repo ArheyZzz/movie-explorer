@@ -1,0 +1,33 @@
+/* Контейнер кнопки */
+.theme-toggle {
+    width: 48px;
+    height: 24px;
+    background: var(--toggle-bg);
+    border-radius: 20px;
+    padding: 2px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s ease;
+}
+
+/* Кружок внутри */
+.toggle-circle {
+    width: 20px;
+    height: 20px;
+    background: var(--toggle-circle);
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* Светлая тема — кружок вправо */
+.toggle-circle.light {
+    transform: translateX(24px);
+}
+
+/* Тёмная тема — кружок влево */
+.toggle-circle.dark {
+    transform: translateX(0);
+}

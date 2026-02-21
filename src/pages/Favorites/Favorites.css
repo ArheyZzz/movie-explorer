@@ -1,0 +1,37 @@
+.favorites-page {
+    padding: 20px;
+}
+
+.favorites-page h1 {
+    margin-bottom: 20px;
+}
+
+.favorites-empty {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.favorites-empty h1 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.favorites-empty p {
+    color: var(--muted-text);
+    margin-bottom: 20px;
+}
+
+.favorites-back {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--accent);
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.favorites-back:hover {
+    background: var(--accent-hover);
+}

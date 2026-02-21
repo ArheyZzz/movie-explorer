@@ -1,0 +1,171 @@
+/* Страница деталей */
+.movie-details-page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 16px 40px;
+}
+
+/* Кнопка назад */
+.back-btn {
+    background: var(--surface-soft);
+    border: none;
+    color: var(--text-color);
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 20px;
+    transition: background 0.2s, transform 0.1s, box-shadow 0.1s;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.back-btn:hover {
+    background: var(--surface-elevated);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* Карточка фильма */
+.movie-details-card {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    border-radius: 18px;
+    background: var(--surface-elevated);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+/* Постер */
+.movie-details-poster {
+    width: 260px;
+    height: auto;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+/* Правая часть */
+.movie-details-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Заголовок */
+.movie-details-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Ряд с бейджами */
+.movie-details-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Бейджи */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+.badge.rating {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge.year {
+    background: var(--surface-soft);
+    color: var(--text-color);
+}
+
+.badge.id {
+    background: #eef2ff;
+    color: #3730a3;
+}
+
+/* Секции */
+.movie-details-section {
+    margin-top: 4px;
+}
+
+.movie-details-section h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.movie-details-section p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--muted-text);
+}
+
+/* Доп. информация */
+.movie-details-extra {
+    list-style: none;
+    padding-left: 0;
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: var(--muted-text);
+}
+
+.movie-details-extra li+li {
+    margin-top: 2px;
+}
+
+/* Скелетон */
+.movie-details-skeleton {
+    width: 260px;
+    height: 390px;
+    border-radius: 14px;
+    background: linear-gradient(90deg,
+            var(--surface-soft) 0%,
+            var(--surface-elevated) 50%,
+            var(--surface-soft) 100%);
+    background-size: 200% 100%;
+    animation: skeleton 1.2s ease-in-out infinite;
+}
+
+.skeleton-line {
+    height: 14px;
+    border-radius: 999px;
+    background: var(--surface-soft);
+    margin-bottom: 8px;
+}
+
+.skeleton-line.title {
+    width: 60%;
+    height: 20px;
+}
+
+@keyframes skeleton {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+    .movie-details-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .movie-details-poster,
+    .movie-details-skeleton {
+        width: 100%;
+        max-width: 320px;
+    }
+}
